@@ -1,0 +1,88 @@
+CALCULATOR
+
+A=int(input("enter the first number"))
+B=int(input("enter the second number"))
+
+while True:
+    print("1.addition")
+    print("2.subtraction")
+    print("3.multiplication")
+    print("4.division")
+    print()
+
+    choice=int(input("enter your choice"))
+
+    if choice==1:
+        print("result=",A+B)
+        print()
+    elif choice==2:
+        print("result=",A-B)
+        print()
+    elif choice==3:
+        print("result=",A*B)
+        print()
+    elif choice==4:
+        print("result=",A/B)
+        print()
+    else:
+        print("invalid choice")
+
+
+
+
+
+
+
+
+history=[]
+
+while True:
+    print()
+    print("1.addition")
+    print("2.subtraction")
+    print("3.multiplication")
+    print("4.division")
+    print("5.view history")
+    print("6.exit")
+    print()
+
+    choice=int(input("enter your choice"))
+
+    if choice==1:
+        A=int(input("enter the first number"))
+        B=int(input("enter the second number"))
+        Result=A+B
+        print()
+        
+    elif choice==2:
+        A=int(input("enter the first number"))
+        B=int(input("enter the second number"))
+        Result=A-B
+        print()
+        
+    elif choice==3:
+        A=int(input("enter the first number"))
+        B=int(input("enter the second number"))
+        Result=A*B
+        print()
+        
+    elif choice==4:
+        A=int(input("enter the first number"))
+        B=int(input("enter the second number"))
+        Result=A/B
+        print()
+        
+    elif choice==5:
+       print("History:")
+       for i in history:
+           print(i)
+           
+    elif choice==6:
+       break
+    
+    else:
+        print("invalid choice")
+
+    if choice>=1 and choice<=4:
+        print("Result=",Result)
+        history.append(Result)

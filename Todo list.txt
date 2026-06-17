@@ -1,0 +1,49 @@
+Todo=[]
+
+while True:
+    print()
+    print("1.Add task")
+    print("2.View tasks")
+    print("3.count of tasks")
+    print("4.Delete task")
+    print("5.Exit")
+    print()
+
+    choice=int(input("Enter your choice"))
+
+    if choice==1:
+        task=input("enter task:")
+        Todo.append(task)
+        print("task added")
+        print()
+
+    elif choice==2:
+        print("To-Do list:")
+        for i in range(len(Todo)):
+            print(i+1,"",Todo[i])
+            print()
+            
+    elif choice==3:
+        print("Total tasks=",len(Todo))
+        print()
+
+    elif choice==4:
+        if len(Todo)==0:
+            print("No Tasks to delete")
+        else:
+            print("Tasks:")
+            
+            for i in range(len(Todo)):
+                print(i+1,"",Todo[i])
+            n=int(input("Enter task number to delete:"))
+
+            Todo.pop(n-1)
+            print("Task Deleted")
+            print()
+        
+    elif choice==5:
+        print("Thankyou")
+        break
+
+    else:
+        print("Invalid choice")
